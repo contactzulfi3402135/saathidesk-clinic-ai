@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SaathiDesk — the clinic front desk that never misses a patient</title>
-<meta name="description" content="Working demo: an AI receptionist for clinics that answers on WhatsApp and voice in English, Hindi and Urdu, books and reschedules appointments, sends reminders and keeps the day's queue full. Built by Zulfiqar Ali.">
+<title>FrontDesk AI — the clinic front desk that never misses a patient</title>
+<meta name="description" content="Working demo: an AI receptionist for clinics that answers on WhatsApp and voice in English, books and reschedules appointments, sends reminders and keeps the day's queue full. Built by Zulfiqar Ali.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
 <style>
@@ -141,43 +141,43 @@ footer a{font-weight:600}
 <body>
 <div class="wrap">
   <header class="topbar">
-    <div class="logo">Saathi<em>Desk</em></div>
+    <div class="logo">FrontDesk <em>AI</em></div>
     <nav aria-label="Main">
       <a href="#demo">Live demo</a>
       <a href="#day">A day with it</a>
       <a href="#pricing">Pricing</a>
-      <a class="pill" href="mailto:contact.zulfi3402135@icloud.com?subject=SaathiDesk%20for%20my%20clinic">Book a setup call</a>
+      <a class="pill" href="mailto:contact.zulfi3402135@icloud.com?subject=FrontDesk AI%20for%20my%20clinic">Book a setup call</a>
     </nav>
   </header>
 
   <div class="hero" id="demo">
     <div>
       <h1>Your clinic's front desk, <span class="hl">answering at 2 a.m.</span></h1>
-      <p class="lede">SaathiDesk is an AI receptionist for clinics. It answers patients on WhatsApp and voice in English, Hindi and Urdu, books and moves appointments, sends reminders, and hands your team a queue that is already sorted. Try it — this console is live.</p>
+      <p class="lede">FrontDesk AI is an AI receptionist for clinics. It answers patients on WhatsApp and voice in English, books and moves appointments, sends reminders, and hands your team a queue that is already sorted. Try it — this console is live.</p>
       <div class="scenarios" role="group" aria-label="Demo scenarios">
         <p>Run a scenario, or type your own message below the chat:</p>
         <button class="scn" data-scn="book">Book an appointment <small>English</small></button>
-        <button class="scn" data-scn="hindi">Patient writes in Hindi <small>Hinglish</small></button>
-        <button class="scn" data-scn="urdu">Patient writes in Urdu <small>Roman Urdu</small></button>
+        <button class="scn" data-scn="fees">Ask about fees <small>price + booking</small></button>
+        <button class="scn" data-scn="reports">Send test reports <small>reports review</small></button>
         <button class="scn" data-scn="reschedule">Reschedule + reminder <small>no-show saved</small></button>
         <button class="scn" data-scn="night">2 a.m. question <small>after hours</small></button>
       </div>
       <p class="note"><strong>Honest label:</strong> this page is a working demo with simulated patients and numbers, built to show exactly how the real system behaves. The real build connects to your clinic's WhatsApp number, calendar and patient list.</p>
     </div>
 
-    <div class="console" aria-label="SaathiDesk live demo console">
+    <div class="console" aria-label="FrontDesk AI live demo console">
       <div class="console-head">
         <div>
           <div class="clinic">CityCare Clinic — front desk</div>
           <div class="clock" id="clock">Today</div>
         </div>
-        <div class="live"><i aria-hidden="true"></i> SaathiDesk answering</div>
+        <div class="live"><i aria-hidden="true"></i> FrontDesk AI answering</div>
       </div>
       <div class="console-grid">
         <div class="chatcol">
           <div class="chat" id="chat" aria-live="polite"></div>
           <form class="composer" id="composer">
-            <input id="input" type="text" autocomplete="off" placeholder="Type like a patient… try “kal appointment chahiye”" aria-label="Message SaathiDesk as a patient">
+            <input id="input" type="text" autocomplete="off" placeholder="Type like a patient… try “I need an appointment tomorrow”" aria-label="Message FrontDesk AI as a patient">
             <button type="submit">Send</button>
           </form>
         </div>
@@ -208,9 +208,9 @@ footer a{font-weight:600}
     <h2>One day, handled end to end.</h2>
     <p class="sub">No new app for patients. They message the number they already know; your team opens one queue in the morning instead of forty unread chats.</p>
     <div class="day">
-      <article><div class="time">07:30</div><h3>Reminders go out</h3><p>Every patient booked today gets a WhatsApp reminder in their language, with one-tap confirm or reschedule.</p></article>
+      <article><div class="time">07:30</div><h3>Reminders go out</h3><p>Every patient booked today gets a WhatsApp reminder clearly, with one-tap confirm or reschedule.</p></article>
       <article><div class="time">09:00</div><h3>Queue is sorted</h3><p>Confirmed, rescheduled and new patients are listed with reason for visit. Your receptionist greets, she does not chase.</p></article>
-      <article><div class="time">13:15</div><h3>Gaps refill themselves</h3><p>A cancellation frees a slot; SaathiDesk offers it to the waitlist and books the first yes. The chair rarely sits empty.</p></article>
+      <article><div class="time">13:15</div><h3>Gaps refill themselves</h3><p>A cancellation frees a slot; FrontDesk AI offers it to the waitlist and books the first yes. The chair rarely sits empty.</p></article>
       <article><div class="time">21:40</div><h3>After hours, still open</h3><p>Fees, timings, directions, reports — answered at night, booked for morning, summary waiting for your team.</p></article>
     </div>
   </section>
@@ -219,11 +219,11 @@ footer a{font-weight:600}
     <div class="outcome">
       <div>
         <h2>You pay for outcomes, not software seats.</h2>
-        <p>Clinics lose patients in the gap between “message sent” and “reply received”. SaathiDesk closes that gap in seconds, in the patient's own language — and its pricing follows the appointments it actually fills.</p>
+        <p>Clinics lose patients in the gap between “message sent” and “reply received”. FrontDesk AI closes that gap in seconds, clearly — and its pricing follows the appointments it actually fills.</p>
       </div>
       <div>
         <div class="big">&lt; 10 sec</div>
-        <div class="cap">target first reply, day or night, EN / Hindi / Urdu</div>
+        <div class="cap">target first reply, day or night, English</div>
       </div>
     </div>
   </section>
@@ -237,12 +237,12 @@ footer a{font-weight:600}
         <div class="price">$149<small> /month</small></div>
         <p>For a single-doctor clinic getting its first automated desk.</p>
         <ul>
-          <li>WhatsApp answering, EN / Hindi / Urdu</li>
+          <li>WhatsApp answering, English</li>
           <li>Booking, reschedule, confirmations</li>
           <li>Daily reminders + morning queue</li>
           <li>Up to 300 patient conversations</li>
         </ul>
-        <a href="mailto:contact.zulfi3402135@icloud.com?subject=SaathiDesk%20Start%20plan">Start with Start</a>
+        <a href="mailto:contact.zulfi3402135@icloud.com?subject=FrontDesk AI%20Start%20plan">Start with Start</a>
       </div>
       <div class="tier feature">
         <h3>Growth</h3>
@@ -254,7 +254,7 @@ footer a{font-weight:600}
           <li>Opt-in follow-ups and recall campaigns</li>
           <li>Up to 1,000 conversations, team handover</li>
         </ul>
-        <a href="mailto:contact.zulfi3402135@icloud.com?subject=SaathiDesk%20Growth%20plan">Start with Growth</a>
+        <a href="mailto:contact.zulfi3402135@icloud.com?subject=FrontDesk AI%20Growth%20plan">Start with Growth</a>
       </div>
       <div class="tier">
         <h3>Multi-branch</h3>
@@ -266,7 +266,7 @@ footer a{font-weight:600}
           <li>Outcome report every week</li>
           <li>Priority support from the builder</li>
         </ul>
-        <a href="mailto:contact.zulfi3402135@icloud.com?subject=SaathiDesk%20Multi-branch">Talk to Zulfiqar</a>
+        <a href="mailto:contact.zulfi3402135@icloud.com?subject=FrontDesk AI%20Multi-branch">Talk to Zulfiqar</a>
       </div>
     </div>
   </section>
@@ -279,7 +279,7 @@ footer a{font-weight:600}
     <div>
       <p><a href="https://zulfiqarali.tech">zulfiqarali.tech</a><br>
       <a href="mailto:contact.zulfi3402135@icloud.com">contact.zulfi3402135@icloud.com</a><br>
-      Faisalabad, Pakistan — replies within minutes to an hour.</p>
+      working worldwide — replies within minutes to an hour.</p>
     </div>
   </footer>
 </div>
@@ -293,11 +293,11 @@ var metrics={answered:14,booked:6,saved:2};
 var slotTimes=['09:00','09:30','10:00','10:30','11:00','11:30','12:00','14:00','14:30','15:00','15:30','16:00','16:30','17:00','17:30','18:00'];
 var taken={'09:00':1,'10:00':1,'11:30':1,'14:30':1,'16:00':1};
 var queue=[
- {t:'09:00',n:'Ayesha K. — follow-up',tag:'confirmed'},
- {t:'10:00',n:'Ravi S. — fever, 2 days',tag:'reminded'},
- {t:'11:30',n:'Fatima B. — reports review',tag:'confirmed'},
- {t:'14:30',n:'Imran A. — knee pain',tag:'new'},
- {t:'16:00',n:'Priya M. — vaccination',tag:'reminded'}
+ {t:'09:00',n:'Emma S. — follow-up',tag:'confirmed'},
+ {t:'10:00',n:'James M. — fever, 2 days',tag:'reminded'},
+ {t:'11:30',n:'Olivia B. — reports review',tag:'confirmed'},
+ {t:'14:30',n:'Noah A. — knee pain',tag:'new'},
+ {t:'16:00',n:'Sophia M. — vaccination',tag:'reminded'}
 ];
 var busy=false;
 function fmtClock(){var d=new Date();document.getElementById('clock').textContent=
@@ -334,10 +334,10 @@ function addMsg(kind,text,who){
 }
 function wait(ms){return new Promise(function(r){setTimeout(r,ms);});}
 function deskSay(text){
- var t=document.createElement('div');t.className='typing';t.textContent='SaathiDesk is replying…';
+ var t=document.createElement('div');t.className='typing';t.textContent='FrontDesk AI is replying…';
  chat.appendChild(t);chat.scrollTop=chat.scrollHeight;
  return wait(650+Math.random()*450).then(function(){
-  t.remove();addMsg('desk',text,'SaathiDesk · WhatsApp');metrics.answered++;renderMetrics();
+  t.remove();addMsg('desk',text,'FrontDesk AI · WhatsApp');metrics.answered++;renderMetrics();
  });
 }
 function patientSay(text,who){addMsg('patient',text,who||'Patient · WhatsApp');return wait(500);}
@@ -349,48 +349,48 @@ function bookSlot(t,name,reason){
 }
 var scenarios={
  book:function(){
-  return patientSay('Hi, I need an appointment with Dr. Shah today. I have had a cough for three days.','Ayesha K. · WhatsApp')
-  .then(function(){return deskSay('Hello Ayesha, I can help right away. Dr. Shah has these openings today: '+freeSlots().slice(0,3).join(', ')+'. Which suits you?');})
-  .then(function(){return patientSay(freeSlots()[1]+' please.','Ayesha K. · WhatsApp');})
-  .then(function(){var t=freeSlots()[1];bookSlot(t,'Ayesha K.','cough, 3 days');
-   return deskSay('Done — you are booked today at '+t+' with Dr. Shah. I have sent the clinic location and a reminder will reach you one hour before. Anything else?');})
+  return patientSay('Hi, I need an appointment with Dr. Carter today. I have had a cough for three days.','Emma S. · WhatsApp')
+  .then(function(){return deskSay('Hello Emma, I can help right away. Dr. Carter has these openings today: '+freeSlots().slice(0,3).join(', ')+'. Which suits you?');})
+  .then(function(){return patientSay(freeSlots()[1]+' please.','Emma S. · WhatsApp');})
+  .then(function(){var t=freeSlots()[1];bookSlot(t,'Emma S.','cough, 3 days');
+   return deskSay('Done — you are booked today at '+t+' with Dr. Carter. I have sent the clinic location and a reminder will reach you one hour before. Anything else?');})
   .then(function(){addMsg('sys','Appointment written to calendar · team notified · reminder scheduled');});
  },
- hindi:function(){
-  return patientSay('Namaste, mujhe kal subah doctor ko dikhana hai. Bukhaar hai do din se.','Ravi S. · WhatsApp')
-  .then(function(){return deskSay('Namaste Ravi ji, bilkul. Kal subah '+freeSlots()[0]+' aur '+freeSlots()[2]+' khaali hain. Kaunsa samay theek rahega?');})
-  .then(function(){return patientSay(freeSlots()[0]+' wala de dijiye. Fees kitni hai?','Ravi S. · WhatsApp');})
-  .then(function(){var t=freeSlots()[0];bookSlot(t,'Ravi S.','bukhaar, 2 din');
-   return deskSay('Ho gaya — kal '+t+' baje aapki appointment pakki. Consultation fees ₹500 hai. Ek ghanta pehle reminder bhej dunga.');})
-  .then(function(){addMsg('sys','Hindi conversation · booking confirmed · reminder scheduled');});
+ fees:function(){
+  return patientSay('Hello, I need to see a doctor tomorrow morning. I have had a fever for two days. How much is the consultation?','James M. · WhatsApp')
+  .then(function(){return deskSay('Hello James, of course. Tomorrow morning '+freeSlots()[0]+' and '+freeSlots()[2]+' are open. The consultation fee is $50. Which time suits you?');})
+  .then(function(){return patientSay(freeSlots()[0]+' please.','James M. · WhatsApp');})
+  .then(function(){var t=freeSlots()[0];bookSlot(t,'James M.','fever, 2 days');
+   return deskSay('Done — your appointment is confirmed for tomorrow at '+t+'. A reminder will reach you one hour before.');})
+  .then(function(){addMsg('sys','Fees answered · booking confirmed · reminder scheduled');});
  },
- urdu:function(){
-  return patientSay('Assalam o alaikum, mujhe apni reports dikhani hain. Aaj koi time mil sakta hai?','Fatima B. · WhatsApp')
-  .then(function(){return deskSay('Wa alaikum assalam Fatima ji. Aaj '+freeSlots()[1]+' aur '+freeSlots()[3]+' available hain. Aap reports ki photo yahin bhej dein, doctor pehle dekh lein ge.');})
-  .then(function(){return patientSay(freeSlots()[3]+' theek hai, reports bhej di hain.','Fatima B. · WhatsApp');})
-  .then(function(){var t=freeSlots()[3];bookSlot(t,'Fatima B.','reports review');
-   return deskSay('Shukriya, reports mil gayi hain aur '+t+' ki appointment confirm hai. Reminder ek ghanta pehle aa jayega.');})
-  .then(function(){addMsg('sys','Roman Urdu conversation · reports collected · team notified');});
+ reports:function(){
+  return patientSay('Hello, I need to show my test reports to the doctor. Is there a time today?','Olivia B. · WhatsApp')
+  .then(function(){return deskSay('Hello Olivia. Today '+freeSlots()[1]+' and '+freeSlots()[3]+' are available. You can send a photo of your reports here and the doctor will review them first.');})
+  .then(function(){return patientSay(freeSlots()[3]+' works. I have sent the reports.','Olivia B. · WhatsApp');})
+  .then(function(){var t=freeSlots()[3];bookSlot(t,'Olivia B.','reports review');
+   return deskSay('Thank you, your reports are received and your '+t+' appointment is confirmed. A reminder will reach you one hour before.');})
+  .then(function(){addMsg('sys','Reports collected · booking confirmed · team notified');});
  },
  reschedule:function(){
-  return addMsg('sys','07:30 — reminder sent to Imran A. for 14:30'),wait(600)
-  .then(function(){return deskSay('Assalam o alaikum Imran, aaj 14:30 par Dr. Shah ke saath aapki appointment hai. Confirm karne ke liye YES likhein, ya naya time batayein.');})
-  .then(function(){return patientSay('Sorry, office se late ho jaunga. 5 baje ke baad koi slot hai?','Imran A. · WhatsApp');})
-  .then(function(){return deskSay('Koi baat nahi. 17:00 aur 17:30 khaali hain — 17:30 kar dun? Aapka 14:30 wala slot waitlist ko de dunga.');})
-  .then(function(){return patientSay('17:30 done.','Imran A. · WhatsApp');})
+  return addMsg('sys','07:30 — reminder sent to Noah A. for 14:30'),wait(600)
+  .then(function(){return deskSay('Hello Noah, this is a reminder for your appointment today at 14:30 with Dr. Carter. Reply YES to confirm, or tell me a new time.');})
+  .then(function(){return patientSay('Sorry, I will be late leaving work. Is there a slot after 5 p.m.?','Noah A. · WhatsApp');})
+  .then(function(){return deskSay('No problem. 17:00 and 17:30 are open — shall I move you to 17:30 and offer your 14:30 slot to the waitlist?');})
+  .then(function(){return patientSay('17:30 done.','Noah A. · WhatsApp');})
   .then(function(){
-   delete taken['14:30'];bookSlot('17:30','Imran A.','knee pain, moved');
-   queue=queue.filter(function(q){return !(q.t==='14:30'&&q.n.indexOf('Imran')===0);});
+   delete taken['14:30'];bookSlot('17:30','Noah A.','knee pain, moved');
+   queue=queue.filter(function(q){return !(q.t==='14:30'&&q.n.indexOf('Noah')===0);});
    metrics.saved++;renderSlots();renderQueue();renderMetrics();
    return deskSay('Done — moved to 17:30. And good news: your old 14:30 slot just went to a waitlisted patient, so the chair stays filled.');})
   .then(function(){addMsg('sys','Reschedule handled · freed slot refilled from waitlist · no-show prevented');});
  },
  night:function(){
-  return addMsg('sys','02:14 — clinic closed, SaathiDesk still answering'),wait(600)
-  .then(function(){return patientSay('Is the clinic open tomorrow? My daughter needs a vaccination.','Priya M. · WhatsApp');})
-  .then(function(){return deskSay('Hello Priya, yes — we open at 9:00 tomorrow and vaccination slots are available at '+freeSlots()[0]+' and '+freeSlots()[2]+'. Shall I book one now so you do not have to call in the morning?');})
-  .then(function(){return patientSay('Yes please, '+freeSlots()[2]+'.','Priya M. · WhatsApp');})
-  .then(function(){var t=freeSlots()[2];bookSlot(t,'Priya M.','daughter vaccination');
+  return addMsg('sys','02:14 — clinic closed, FrontDesk AI still answering'),wait(600)
+  .then(function(){return patientSay('Is the clinic open tomorrow? My daughter needs a vaccination.','Sophia M. · WhatsApp');})
+  .then(function(){return deskSay('Hello Sophia, yes — we open at 9:00 tomorrow and vaccination slots are available at '+freeSlots()[0]+' and '+freeSlots()[2]+'. Shall I book one now so you do not have to call in the morning?');})
+  .then(function(){return patientSay('Yes please, '+freeSlots()[2]+'.','Sophia M. · WhatsApp');})
+  .then(function(){var t=freeSlots()[2];bookSlot(t,'Sophia M.','daughter vaccination');
    return deskSay('Booked for '+t+'. Please bring her vaccination card. Sleep well — the team will see this in the morning queue.');})
   .then(function(){addMsg('sys','After-hours booking captured instead of lost');});
  }
@@ -405,25 +405,25 @@ document.querySelectorAll('.scn').forEach(function(btn){
 });
 function replyFor(text){
  var s=text.toLowerCase();
- if(/fee|price|cost|charges|kitni|kitne/.test(s))
-  return 'Consultation is ₹500 / Rs 1,500 depending on the doctor, and follow-ups within 7 days are free. Shall I book you a slot today? Openings: '+freeSlots().slice(0,3).join(', ')+'.';
- if(/time|timing|open|kab|hours/.test(s))
+ if(/fee|price|cost|charges/.test(s))
+  return 'Consultation is $50 / $75 depending on the doctor, and follow-ups within 7 days are free. Shall I book you a slot today? Openings: '+freeSlots().slice(0,3).join(', ')+'.';
+ if(/time|timing|open|hours/.test(s))
   return 'We are open 9:00–13:00 and 14:00–18:00, Monday to Saturday. I can book you right here — today has '+freeSlots().slice(0,3).join(', ')+' free.';
- if(/appointment|book|chahiye|dikhana|milna|slot/.test(s)){
+ if(/appointment|book|slot/.test(s)){
   var t=freeSlots()[0];
   if(t){bookSlot(t,'You (demo patient)','booked by chat');
    return 'Done — I have booked you today at '+t+'. A reminder will reach you one hour before. If you need another time, just tell me.';}
   return 'Today is fully booked, but I have added you to the waitlist and will message the moment a slot opens.';
  }
- if(/reschedule|change|late|move|badal/.test(s)){
+ if(/reschedule|change|late|move/.test(s)){
   metrics.saved++;renderMetrics();
   return 'No problem — I can move your appointment. Later today we have '+freeSlots().slice(-3).join(', ')+'. Tell me which one and I will shift it and refill your old slot.';
  }
  if(/report|result|test/.test(s))
   return 'You can send your reports right here in this chat. I will attach them to your file and the doctor will review them before your visit.';
- if(/salam|assalam|namaste|hello|hi\b/.test(s))
-  return 'Wa alaikum assalam / Namaste / Hello — welcome to CityCare Clinic. I can book an appointment, share fees and timings, or take your reports. What do you need?';
- return 'I understood that as a clinic question and noted it for the team. I can also book, reschedule, share fees/timings, or collect reports — try “kal appointment chahiye” or tap a scenario on the left.';
+ if(/hello|hi\b/.test(s))
+  return 'Hello — welcome to CityCare Clinic. I can book an appointment, share fees and timings, or take your reports. What do you need?';
+ return 'I understood that as a clinic question and noted it for the team. I can also book, reschedule, share fees/timings, or collect reports — try “I need an appointment tomorrow” or tap a scenario on the left.';
 }
 document.getElementById('composer').addEventListener('submit',function(e){
  e.preventDefault();
@@ -434,7 +434,7 @@ document.getElementById('composer').addEventListener('submit',function(e){
  .then(function(){busy=false;input.focus();});
 });
 addMsg('sys','Live demo — pick a scenario, tap a free slot, or type like a patient');
-deskSay('Assalam o alaikum, CityCare Clinic mein khush aamdeed. I am SaathiDesk — I book appointments, answer questions and send reminders in English, Hindi and Urdu. How can I help?');
+deskSay('Hello, welcome to CityCare Clinic. I am FrontDesk AI — I book appointments, answer questions and send reminders in English. How can I help?');
 renderSlots();renderQueue();renderMetrics();
 })();
 </script>
